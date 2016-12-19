@@ -3,10 +3,10 @@ Hello World - Hard의 위키 페이지입니다.
 이 페이지에는 commit된 프로그램들에 대한 간단한 설명과, 향후 업데이트 계획 등이 실려 있습니다.
 
 # commit된 프로그램 목록
-1. lottery.py
+1. daliylotto.py(이전 이름 : lottery.py)
 2. matgo.zip(이 안에 matgo.py와 하위 클래스 파일들이 들어 있습니다.)
 
-## lottery.py
+## daliylotto.py
 '파이널판타지 14(개발사 : 스퀘어에닉스 - 일본)'의 '일일 복권'기능을 
 
 파이썬으로 구현한 프로그램입니다.
